@@ -26,10 +26,11 @@ The dataset used in this project was a simulated healthcare dataset structured a
 ## Tools and Technology
 Microsoft Excel
 
+
+## Pivot Table Analysis
 <br>
-<br>
-# Pivot Table Analysis
-![](Visuals/Executive.png)
+
+![](Visuals/Pivot_Table.png)
 
 The image Above displays an Excel workbook transformed into a compact analytics dashboard using PivotTables, summary statistics, and visual charts to provide a comprehensive, data-driven overview of key business performance metrics for LifeCare Hospitals
 <br>
@@ -39,7 +40,7 @@ The image Above displays an Excel workbook transformed into a compact analytics 
 The dashboard is structured into three key analytical layers, each designed to answer specific operational and strategic questions within the hospital.
 
 
-**Analysis Performed**
+# Dashboard
 
 <br>
 <br>
